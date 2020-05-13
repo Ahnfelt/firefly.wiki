@@ -14,5 +14,4 @@ function main(system) {
 }
 ```
 
-`firefly Main.ff`
-Runs Main.ff, getting the requested compiler and packages, checking safety and trust, etc. based on the directives. Generates a version lockfile `.Main.ff.versions`. If there's no `main` function, builds a library.
+`firefly Main.ff` runs Main.ff, getting the requested compiler and packages, checking safety and trust, etc. based on the directives. Generates a version lockfile `.Main.ff.versions`. If there's no `main` function, builds a library.

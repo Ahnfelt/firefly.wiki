@@ -2,6 +2,7 @@
 
 Main.ff
 ```
+#!/path/to/firefly
 #firefly 0 unsafe
 #mirror https://mymirror/mirror
 #safe HashMap ahnfelt/hashmap 2 3
